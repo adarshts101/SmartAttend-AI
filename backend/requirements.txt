@@ -1,0 +1,7 @@
+flask==3.0.0
+flask-cors==4.0.0
+opencv-python==4.9.0.80
+numpy==1.26.4
+# DeepFace for production face recognition (optional but recommended)
+# deepface==0.0.93
+# tensorflow==2.15.0
